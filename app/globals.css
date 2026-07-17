@@ -114,6 +114,8 @@ h1 { font-size: clamp(48px, 7vw, 70px); line-height: 1.05; }
 .profile-meta { display: grid; padding: 18px 4px 14px; }
 .profile-meta strong { font-family: Georgia, "Times New Roman", serif; font-size: 18px; }
 .profile-meta span { color: var(--muted); font-size: 13px; }
+.profile-meta a { margin-top: 7px; color: var(--accent); font-size: 12px; }
+.profile-meta a:hover { text-decoration: underline; }
 .status { padding: 12px 4px 2px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
 .status i { display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: #3a9b68; }
 
@@ -146,7 +148,10 @@ h1 { font-size: clamp(48px, 7vw, 70px); line-height: 1.05; }
 
 .contact { padding: 82px 24px 90px; text-align: center; }
 .contact h2 { font-size: clamp(36px, 6vw, 56px); }
-.contact > p:last-child { margin: 16px auto 0; color: var(--muted); }
+.contact > p:not(.eyebrow) { margin: 16px auto 0; color: var(--muted); }
+.contact-link { display: inline-block; margin-top: 18px; color: var(--accent); font-weight: 700; }
+.contact-link span { display: inline-block; transition: transform .18s ease; }
+.contact-link:hover span { transform: translate(2px, -2px); }
 
 footer {
   min-height: 94px;

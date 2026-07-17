@@ -29,12 +29,13 @@ export default function Home() {
               of machine learning and real-world applications.
             </p>
             <div className="link-row" aria-label="Profile links">
-              <a href="#contact">Contact <Arrow /></a>
-              <a href="https://scholar.google.com/" target="_blank" rel="noreferrer">
+              <a href="mailto:zg33@rice.edu">Email <Arrow /></a>
+              <a
+                href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=9muwQv4AAAAJ"
+                target="_blank"
+                rel="noreferrer"
+              >
                 Google Scholar <Arrow />
-              </a>
-              <a href="https://github.com/" target="_blank" rel="noreferrer">
-                GitHub <Arrow />
               </a>
             </div>
           </div>
@@ -45,6 +46,7 @@ export default function Home() {
               <strong>Zhixuan Ge</strong>
               <span>Research Assistant</span>
               <span>Working with Prof. Wei Qiu</span>
+              <a href="mailto:zg33@rice.edu">zg33@rice.edu</a>
             </div>
             <div className="status"><i aria-hidden="true" /> Open to research conversations</div>
           </aside>
@@ -84,7 +86,8 @@ export default function Home() {
         <section className="contact" id="contact">
           <p className="eyebrow">Get in touch</p>
           <h2>Let&apos;s talk research.</h2>
-          <p>Email and profile links can be added here whenever you&apos;re ready.</p>
+          <p>For research conversations and academic inquiries, reach me at</p>
+          <a className="contact-link" href="mailto:zg33@rice.edu">zg33@rice.edu <Arrow /></a>
         </section>
       </main>
 
