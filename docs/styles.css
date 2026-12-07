@@ -22,14 +22,14 @@ a:hover { text-decoration: underline; }
 
 section { margin-bottom: 40px; }
 
-h1 { font-size: 34px; font-weight: 500; margin: 0 0 16px; text-align: center; }
+h1 { font-size: 34px; font-weight: 600; margin: 0 0 16px; }
 h2 { font-size: 22px; font-weight: 500; margin: 0 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
 section h2 + ul + h2 { margin-top: 28px; }
 
-.about { display: flex; gap: 32px; align-items: center; }
+.about { display: flex; gap: 40px; align-items: flex-start; }
 .about-text { flex: 1; }
 .about-text p { margin: 0 0 12px; }
-.about-photo { flex: 0 0 200px; }
+.about-photo { flex: 0 0 200px; margin-top: 64px; }
 .about-photo img, .photo-placeholder {
   width: 200px; height: 200px; border-radius: 50%; object-fit: cover; display: block;
 }
@@ -38,7 +38,7 @@ section h2 + ul + h2 { margin-top: 28px; }
   font-size: 48px; font-weight: 600; letter-spacing: 2px;
 }
 .callout { font-weight: 600; }
-.links { text-align: center; margin-top: 16px !important; }
+.links { margin-top: 16px !important; }
 
 ul.news, ul.exp { list-style: none; padding: 0; margin: 0; }
 ul.news li, ul.exp li { display: flex; gap: 16px; padding: 4px 0; }
@@ -65,7 +65,7 @@ footer { color: var(--muted); font-size: 13px; text-align: right; }
 
 @media (max-width: 640px) {
   .about { flex-direction: column-reverse; }
-  .about-photo { flex-basis: auto; }
+  .about-photo { flex-basis: auto; margin-top: 0; }
   .about-photo img, .photo-placeholder { width: 150px; height: 150px; }
   ul.news li, ul.exp li, .pub { flex-direction: column; gap: 4px; }
   .pub-venue { align-self: flex-start; padding: 3px 10px; }
